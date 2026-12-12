@@ -186,7 +186,7 @@ const Home = () => {
         <div className="category-grid">
           <div className="category-card active">
             <img
-              src="https://themewagon.github.io/sarab/img/menu/4.jpg"
+              src="https://img.magnific.com/free-photo/assortment-indian-dishes-platter_23-2152002848.jpg?semt=ais_hybrid&w=740&q=80"
               alt="All Items"
             />
             <h4>All Items</h4>

@@ -22,9 +22,8 @@ const Reservation = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const api = "http://127.0.0.1:8000/reservations/";
+    const api = "http://127.0.0.1:8000/Reservation/";
     await axios.post(api, mydata);
-
     setSubmitted(true);
     setMydata({
       Name: "",

@@ -76,6 +76,78 @@
   color: red;
 }
 
+
+/* ------------------------------------------------------------------
+   Append this block into your existing Header.css
+   (Login / Register box next to the cart icon)
+   ------------------------------------------------------------------ */
+
+.auth-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-right: 20px;
+}
+
+.auth-login-link {
+  display: flex;
+  align-items: center;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.auth-login-link:hover {
+  color: #f32626;
+}
+
+.auth-register-btn {
+  background-color: #f32626;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.auth-register-btn:hover {
+  background-color: #c8371c;
+  color: #fff;
+}
+
+.auth-user-dropdown .dropdown-toggle {
+  display: flex;
+  align-items: center;
+  color: #333 !important;
+  font-size: 15px;
+  font-weight: 500;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.auth-user-dropdown .dropdown-toggle:hover,
+.auth-user-dropdown .dropdown-toggle:focus {
+  color: #f32626 !important;
+}
+
+.auth-user-dropdown .dropdown-toggle::after {
+  margin-left: 8px;
+}
+
+.auth-user-toggle {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+
 @media (max-width: 991px) {
   .navbar .container {
     width: 100%;
@@ -247,5 +319,14 @@
 
   .cart-icon {
     font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .auth-login-link span,
+  .auth-box {
+    gap: 10px;
+  }
+  .auth-register-btn {
+    padding: 6px 14px;
   }
 }

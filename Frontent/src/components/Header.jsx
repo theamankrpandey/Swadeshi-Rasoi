@@ -1,17 +1,60 @@
+import { useState, useEffect } from "react";
 import Container from "react-bootstrap/Container";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
-import { Link } from "react-router-dom";
+import NavDropdown from "react-bootstrap/NavDropdown";
+import { Link, useNavigate } from "react-router-dom";
 import Home from "../pages/Home";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faCartShopping } from "@fortawesome/free-solid-svg-icons";
+import { faCartShopping, faUser } from "@fortawesome/free-solid-svg-icons";
 import { faInstagram } from "@fortawesome/free-brands-svg-icons";
 import MyCart from "../pages/MyCart";
 import { useSelector } from "react-redux";
 import "../assets/css/Header.css";
+
 const TopNav = () => {
   const cart = useSelector((state) => state.MyCart.cart);
   const cartlength = cart.length;
+  const navigate = useNavigate();
+
+  // ---- Auth (Django login se localStorage me save hua data) ----
+  const [user, setUser] = useState(null);
+
+  const syncUser = () => {
+    const accountName = localStorage.getItem("account_name");
+    const accountId = localStorage.getItem("account_id");
+
+    if (accountName) {
+      setUser({ name: accountName, id: accountId });
+    } else {
+      setUser(null);
+    }
+  };
+
+  useEffect(() => {
+    syncUser();
+
+    const handleAuthChange = () => syncUser();
+    window.addEventListener("auth-changed", handleAuthChange);
+
+    return () => {
+      window.removeEventListener("auth-changed", handleAuthChange);
+    };
+  }, []);
+
+  const handleLogout = () => {
+    // Clear all auth-related localStorage keys
+    localStorage.removeItem("account_name");
+    localStorage.removeItem("account_id");
+    localStorage.removeItem("user");
+    localStorage.removeItem("access");
+    localStorage.removeItem("refresh");
+    setUser(null);
+    window.dispatchEvent(new Event("auth-changed"));
+    navigate("/login");
+  };
+  // ----------------------------------------------------------------
+
   return (
     <>
       <Navbar style={{ backgroundColor: "#111111" }}>
@@ -31,7 +74,6 @@ const TopNav = () => {
             </Nav.Link>
           </Nav>
 
-          
           <Nav>
             <Nav.Link
               style={{
@@ -103,15 +145,49 @@ const TopNav = () => {
             <Nav.Link href="#pricing">Pricing</Nav.Link>
           </Nav>
         </Container>
+
+        <div className="auth-box">
+          {user ? (
+            <NavDropdown
+              title={
+                <span className="auth-user-toggle">
+                  <FontAwesomeIcon icon={faUser} style={{ marginRight: "6px" }} />
+                  {user.name || user.username || "User"}
+                </span>
+              }
+              id="user-dropdown"
+              className="auth-user-dropdown"
+            >
+              <NavDropdown.Item as={Link} to="/profile">
+                My Profile
+              </NavDropdown.Item>
+              <NavDropdown.Item as={Link} to="/myorders">
+                My Orders
+              </NavDropdown.Item>
+              <NavDropdown.Divider />
+              <NavDropdown.Item onClick={handleLogout}>
+                Logout
+              </NavDropdown.Item>
+            </NavDropdown>
+          ) : (
+            <>
+              <Link to="/login" className="auth-login-link">
+                <FontAwesomeIcon icon={faUser} style={{ marginRight: "6px" }} />
+                Login
+              </Link>
+              <Link to="Register/" className="auth-register-btn">
+                Register
+              </Link>
+            </>
+          )}
+        </div>
+
         <div className="cart-box">
           <Link to="mycart" className="cart-link">
             <div className="cart-icon-box">
               <FontAwesomeIcon icon={faCartShopping} className="cart-icon" />
-
               <span className="cart-count">{cartlength}</span>
             </div>
-
-            
           </Link>
         </div>
       </Navbar>

@@ -1,0 +1,250 @@
+/* Swadeshi Rasoi — Login page */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap');
+
+.rasoi-auth-wrapper {
+  --rasoi-red: #e6472a;
+  --rasoi-red-dark: #c8371c;
+  --rasoi-orange: #f4a259;
+  --rasoi-ink: #241a16;
+  --rasoi-ink-soft: #6b5d56;
+  --rasoi-cream: #fdf7f2;
+  --rasoi-border: #ecdfd6;
+  --rasoi-error: #d64545;
+  --rasoi-success: #2f9e5b;
+
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  font-family: 'Poppins', sans-serif;
+  background: var(--rasoi-cream);
+  color: var(--rasoi-ink);
+}
+
+.rasoi-auth-wrapper * {
+  box-sizing: border-box;
+}
+
+/* ---------- form panel (left, on login) ---------- */
+
+.rasoi-auth-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  order: 1;
+}
+
+.rasoi-auth-form-box {
+  width: 100%;
+  max-width: 400px;
+}
+
+.rasoi-auth-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin-bottom: 6px;
+}
+
+.rasoi-auth-subtitle {
+  font-size: 14px;
+  color: var(--rasoi-ink-soft);
+  margin-bottom: 24px;
+}
+
+.rasoi-auth-messages {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rasoi-message {
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fdecea;
+  color: var(--rasoi-error);
+  border: 1px solid #f6cbc6;
+}
+
+.rasoi-message-success {
+  background: #e9f8ef;
+  color: var(--rasoi-success);
+  border-color: #c9ecd6;
+}
+
+.rasoi-auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.rasoi-field-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--rasoi-ink);
+  margin: 14px 0 6px;
+}
+
+.rasoi-field-label:first-of-type {
+  margin-top: 0;
+}
+
+.rasoi-field-input {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--rasoi-border);
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rasoi-field-input:focus {
+  border-color: var(--rasoi-red);
+  box-shadow: 0 0 0 3px rgba(230, 71, 42, 0.12);
+}
+
+.rasoi-submit-btn {
+  margin-top: 24px;
+  padding: 13px 18px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--rasoi-red), var(--rasoi-red-dark));
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rasoi-submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(230, 71, 42, 0.28);
+}
+
+.rasoi-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.rasoi-auth-switch {
+  margin-top: 22px;
+  font-size: 13px;
+  color: var(--rasoi-ink-soft);
+  text-align: center;
+}
+
+.rasoi-auth-switch a {
+  color: var(--rasoi-red);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.rasoi-auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- visual panel (right, on login) ---------- */
+
+.rasoi-auth-visual {
+  position: relative;
+  padding: 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  order: 2;
+  background:
+    linear-gradient(160deg, rgba(36, 20, 14, 0.86), rgba(198, 55, 26, 0.72)),
+    url('https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=1400&auto=format&fit=crop')
+    center / cover no-repeat;
+  color: #fff;
+}
+
+.rasoi-auth-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(244, 162, 89, 0.25), transparent 55%);
+}
+
+.rasoi-auth-brand {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rasoi-brand-mark {
+  font-size: 26px;
+}
+
+.rasoi-brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.rasoi-brand-name em {
+  font-style: normal;
+  color: var(--rasoi-orange);
+}
+
+.rasoi-auth-tagline {
+  position: relative;
+  z-index: 1;
+  max-width: 420px;
+}
+
+.rasoi-auth-tagline h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.rasoi-auth-tagline p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.rasoi-auth-stats {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 32px;
+}
+
+.rasoi-auth-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.rasoi-auth-stats strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+.rasoi-auth-stats span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+  margin-top: 2px;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 860px) {
+  .rasoi-auth-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .rasoi-auth-visual {
+    display: none;
+  }
+  .rasoi-auth-panel {
+    padding: 32px 20px;
+  }
+}
