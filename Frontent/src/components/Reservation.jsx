@@ -22,7 +22,7 @@ const Reservation = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const api = "http://127.0.0.1:8000/Reservation/";
+    const api = "https://theamankrpandey.pythonanywhere.com/Reservation/";
     await axios.post(api, mydata);
     setSubmitted(true);
     setMydata({

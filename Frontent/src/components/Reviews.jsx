@@ -7,7 +7,7 @@ const Reviews = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   const Loaddata = async () => {
-    const api = "http://127.0.0.1:8000/reviews/";
+    const api = "https://theamankrpandey.pythonanywhere.com/reviews/";
     const response = await axios.get(api);
     console.log(response.data);
     setMydata(response.data);

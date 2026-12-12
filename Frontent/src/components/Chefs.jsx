@@ -6,7 +6,7 @@ const Chefs = () => {
   const [mydata, setMydata] = useState([]);
 
   const Loaddata = async () => {
-    const api = "http://127.0.0.1:8000/chefs/";
+    const api = "https://theamankrpandey.pythonanywhere.com//chefs/";
     const response = await axios.get(api);
     console.log(response.data);
     setMydata(response.data);
