@@ -25,7 +25,7 @@ const Register = () => {
     setLoading(true);
     try {
       await axios.post(
-        "http://localhost:8000/register/",
+        "https://theamankrpandey.pythonanywhere.com/register/",
         formData,
         { withCredentials: true }
       );

@@ -11,7 +11,7 @@ const MyCart = () => {
   const [data, Setdata] = useState([]);
   const dispatch = useDispatch();
   const Loaddata = async () => {
-    const api = "http://127.0.0.1:8000/items/";
+    const api = "https://theamankrpandey.pythonanywhere.com/items/";
     const response = await axios.get(api);
     console.log(response.data);
     Setdata(response.data);
