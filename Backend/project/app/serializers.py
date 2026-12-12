@@ -30,3 +30,11 @@ class ReservationSerializer(serializers.ModelSerializer):
         model = Reservation
         fields = '__all__'
         read_only_fields = ['Status', 'TableNumber']
+
+class AccountSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Account
+        fields = ["id", "Name", "Email", "Phone", "CreatedAt"]
+        extra_kwargs = {
+            "Password": {"write_only": True}
+        }

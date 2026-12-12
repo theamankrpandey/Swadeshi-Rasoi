@@ -69,3 +69,17 @@ class Reservation(models.Model):
 
     def __str__(self):
         return f"{self.Name} - {self.Date} {self.Time}"
+
+
+
+class Account(models.Model):
+    Name = models.CharField(max_length=200)
+    Email = models.EmailField(unique=True)
+    Phone = models.CharField(max_length=20, null=True, blank=True)
+    Password = models.CharField(max_length=200)
+    CreatedAt = models.DateTimeField(auto_now_add=True)
+ 
+    def __str__(self):
+        return self.Name
+
+

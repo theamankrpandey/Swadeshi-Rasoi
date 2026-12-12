@@ -6,6 +6,14 @@ from django.core.mail import send_mail
 from django.conf import settings
 from django.views.decorators.csrf import csrf_exempt
 from django.http import JsonResponse
+from django.contrib import messages
+from django.contrib.auth.hashers import make_password, check_password
+from django.views.decorators.cache import never_cache
+import json
+from django.http import JsonResponse
+from django.views.decorators.http import require_POST
+from django.views.decorators.cache import never_cache
+from django.contrib.auth.hashers import make_password, check_password
 # Create your views here.
 class ItemViewSet(ModelViewSet):
     queryset = Item.objects.all()
@@ -120,3 +128,56 @@ class ReservationViewSet(ModelViewSet):
 #         return JsonResponse({"message": "Reservation created successfully"})
 
 #     return JsonResponse({"error": "Only POST allowed"}, status=405)
+
+
+
+
+@csrf_exempt
+@require_POST
+def account_register(req):
+    data = json.loads(req.body)
+    n = data.get("full_name")
+    e = data.get("email")
+    ph = data.get("phone")
+    p = data.get("password")
+    cp = data.get("confirm_password")
+    user = Account.objects.filter(Email=e)
+    if user:
+        return JsonResponse({"message": "Email id already exists!"}, status=400)
+    else:
+        if p == cp:
+            Account.objects.create(
+                Name=n,
+                Email=e,
+                Phone=ph,
+                Password=make_password(p),
+            )
+            return JsonResponse({"message": "Registration successful."}, status=201)
+        else:
+            return JsonResponse({"message": "Password & Confirm_password not matched"}, status=400)
+ 
+ 
+@csrf_exempt
+@require_POST
+def account_login(req):
+    data = json.loads(req.body)
+    e = data.get("email")
+    p = data.get("password")
+ 
+    user = Account.objects.filter(Email=e)
+    if user:
+        acc_data = Account.objects.get(Email=e)
+        if check_password(p, acc_data.Password):
+            req.session["account_id"] = acc_data.id
+            return JsonResponse({"message": f"Welcome back, {acc_data.Name}!", "name": acc_data.Name}, status=200)
+        else:
+            return JsonResponse({"message": "email & password not match"}, status=401)
+    else:
+        return JsonResponse({"message": "Account not exist in our records"}, status=404)
+ 
+ 
+@never_cache
+def account_logout(req):
+    if "account_id" in req.session:
+        req.session.flush()
+    return JsonResponse({"message": "Logged out."})

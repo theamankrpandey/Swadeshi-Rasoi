@@ -1,0 +1,533 @@
+[
+{
+  "model": "app.item",
+  "pk": 1,
+  "fields": {
+    "Name": "Chole with Samosa",
+    "Image": "https://b.zmtcdn.com/data/dish_photos/cb6/b7e9db32d8fc144cf800dc9a9c46bcb6.jpeg?fit=around|130:130&crop=130:130;*,*",
+    "Category": "Snacks",
+    "Description": "Best in Samosa Tasty 2 Samosa With Chole",
+    "Restaurant_Name": "Sharma Chat Bhandar",
+    "Price": 59,
+    "Quantity": 1,
+    "OldPrice": null,
+    "Rating": 0,
+    "Tag": null,
+    "TagType": null
+  }
+},
+{
+  "model": "app.item",
+  "pk": 2,
+  "fields": {
+    "Name": "Mini Delux Thali",
+    "Image": "https://b.zmtcdn.com/data/dish_photos/fde/5d90b83a45e17b212d51ba151ff3afde.jpg?fit=around|130:130&crop=130:130;*,*",
+    "Category": "Snacks",
+    "Description": "4 Butter Roti+Matar Paneer+Dal fry+Jeera Rice+Salad+Achar",
+    "Restaurant_Name": "Azad - Raj Bhojnalaya & Restaurant",
+    "Price": 199,
+    "Quantity": 1,
+    "OldPrice": null,
+    "Rating": 0,
+    "Tag": null,
+    "TagType": null
+  }
+},
+{
+  "model": "app.item",
+  "pk": 3,
+  "fields": {
+    "Name": "Sabji with Roti",
+    "Image": "https://b.zmtcdn.com/data/dish_photos/130/6d94919de3713288271016e786889130.jpeg?fit=around|130:130&crop=130:130;*,*",
+    "Category": "Snacks",
+    "Description": "4 Plain Roti+Seasonal Veg+achhar",
+    "Restaurant_Name": "Azad - Raj Bhojnalaya & Restaurant",
+    "Price": 99,
+    "Quantity": 1,
+    "OldPrice": null,
+    "Rating": 0,
+    "Tag": null,
+    "TagType": null
+  }
+},
+{
+  "model": "app.item",
+  "pk": 4,
+  "fields": {
+    "Name": "Classic Smash Burger",
+    "Image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=400&fit=crop",
+    "Category": "Burgers",
+    "Description": "Double smashed patty, cheddar, caramelized onions, pickles & special sauce",
+    "Restaurant_Name": "Swadeshi Rasoi",
+    "Price": 14,
+    "Quantity": 1,
+    "OldPrice": 18,
+    "Rating": 128,
+    "Tag": "Hot",
+    "TagType": "hot"
+  }
+},
+{
+  "model": "app.item",
+  "pk": 5,
+  "fields": {
+    "Name": "Nutella Lava Cake",
+    "Image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&h=400&fit=crop",
+    "Category": "Desserts",
+    "Description": "Molten chocolate cake with Nutella center, vanilla ice cream & caramel",
+    "Restaurant_Name": "Swadeshi Rasoi",
+    "Price": 8,
+    "Quantity": 1,
+    "OldPrice": 11,
+    "Rating": 56,
+    "Tag": "New",
+    "TagType": "new"
+  }
+},
+{
+  "model": "app.item",
+  "pk": 6,
+  "fields": {
+    "Name": "Truffle Mushroom Pasta",
+    "Image": "https://www.sweetteaandthyme.com/wp-content/uploads/2024/02/truffle-mushroom-pasta-overhead-on-tray.jpg",
+    "Category": "Pasta",
+    "Description": "Al dente tagliatelle, wild mushrooms, black truffle, parmesan & thyme",
+    "Restaurant_Name": "Swadeshi Rasoi",
+    "Price": 16,
+    "Quantity": 1,
+    "OldPrice": null,
+    "Rating": 88,
+    "Tag": "Chef's Pick",
+    "TagType": "chef"
+  }
+},
+{
+  "model": "app.foodshow",
+  "pk": 1,
+  "fields": {
+    "Name": "Gourmet Burgers",
+    "Image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&h=1100&fit=crop",
+    "Description": "Our award-winning smash burgers, hand-crafted with 100% premium beef, aged cheddar and house-made sauces."
+  }
+},
+{
+  "model": "app.foodshow",
+  "pk": 2,
+  "fields": {
+    "Name": "Artisan Pizzas",
+    "Image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&h=700&fit=crop",
+    "Description": "Wood-fired pizzas topped with fresh vegetables, premium cheese blends and signature house sauces."
+  }
+},
+{
+  "model": "app.foodshow",
+  "pk": 3,
+  "fields": {
+    "Name": "Crispy Fried Chicken",
+    "Image": "https://www.licious.in/blog/wp-content/uploads/2020/12/Healthy-Crispy-chicken.jpg",
+    "Description": "Crispy fried chicken sandwich loaded with pickles, slaw and a creamy signature sauce drizzle."
+  }
+},
+{
+  "model": "app.foodshow",
+  "pk": 4,
+  "fields": {
+    "Name": "Sweet Treats",
+    "Image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=900&h=700&fit=crop",
+    "Description": "Chocolate-glazed donuts loaded with colorful sprinkles - the perfect sweet finish to any meal."
+  }
+},
+{
+  "model": "app.foodshow",
+  "pk": 5,
+  "fields": {
+    "Name": "Gourmet Platters",
+    "Image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=900&h=700&fit=crop",
+    "Description": "Chef-curated small plates featuring grilled meats, fresh greens and bold flavor combinations."
+  }
+},
+{
+  "model": "app.chef",
+  "pk": 1,
+  "fields": {
+    "Name": "Alice Mortal",
+    "Image": "https://cdn.pixabay.com/photo/2019/06/18/10/46/platting-4282016_640.jpg",
+    "Role": "Head Chef",
+    "Experience": "12 years experience",
+    "Instagram": "https://instagram.com",
+    "Facebook": "https://facebook.com",
+    "Twitter": "https://twitter.com"
+  }
+},
+{
+  "model": "app.chef",
+  "pk": 2,
+  "fields": {
+    "Name": "Michael Corn",
+    "Image": "https://images.stockcake.com/public/6/5/4/65467d66-3984-46ce-b8ba-84c2b663c952_large/culinary-excellence-achieved-stockcake.jpg",
+    "Role": "Grill Master",
+    "Experience": "8 years experience",
+    "Instagram": "https://instagram.com",
+    "Facebook": "https://facebook.com",
+    "Twitter": "https://twitter.com"
+  }
+},
+{
+  "model": "app.chef",
+  "pk": 3,
+  "fields": {
+    "Name": "Faz Chowdel",
+    "Image": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&h=600&fit=crop",
+    "Role": "Pastry Chef",
+    "Experience": "10 years experience",
+    "Instagram": "https://instagram.com",
+    "Facebook": "https://facebook.com",
+    "Twitter": "https://twitter.com"
+  }
+},
+{
+  "model": "app.chef",
+  "pk": 4,
+  "fields": {
+    "Name": "William Latnum",
+    "Image": "https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=500&h=600&fit=crop",
+    "Role": "Pizza Artisan",
+    "Experience": "9 years experience",
+    "Instagram": "https://instagram.com",
+    "Facebook": "https://facebook.com",
+    "Twitter": "https://twitter.com"
+  }
+},
+{
+  "model": "app.review",
+  "pk": 1,
+  "fields": {
+    "Name": "Cameron Fox",
+    "Image": "https://randomuser.me/api/portraits/men/32.jpg",
+    "Role": "Food Blogger",
+    "Rating": 5,
+    "Description": "Ordered delivery and the food arrived hot and fresh in 22 minutes. Portions are generous. Sarab has become my go-to comfort food spot without question."
+  }
+},
+{
+  "model": "app.review",
+  "pk": 2,
+  "fields": {
+    "Name": "Priya Sharma",
+    "Image": "https://randomuser.me/api/portraits/women/44.jpg",
+    "Role": "Food Enthusiast",
+    "Rating": 5,
+    "Description": "The truffle pasta blew my mind. I didn't expect that quality from a fast food place. Great ambiance, super friendly staff. Highly recommended!"
+  }
+},
+{
+  "model": "app.review",
+  "pk": 3,
+  "fields": {
+    "Name": "David Park",
+    "Image": "https://randomuser.me/api/portraits/men/54.jpg",
+    "Role": "Corporate Client",
+    "Rating": 5,
+    "Description": "Catered our office party of 50 people and everything was flawless. Fresh, delicious, on time and well presented. Nashville chicken was the absolute star!"
+  }
+},
+{
+  "model": "app.review",
+  "pk": 4,
+  "fields": {
+    "Name": "Monica Wilber",
+    "Image": "https://randomuser.me/api/portraits/women/68.jpg",
+    "Role": "Regular Customer",
+    "Rating": 5,
+    "Description": "Honestly the best burgers I've ever had. The smash burger is incredible - perfectly crispy edges, juicy inside, and those pickles! We come every Friday now."
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 1,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "09:00 AM",
+    "SpecialRequests": "python manage.py makemigrations\npython manage.py migrate",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T13:56:59.799Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 2,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "+919934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal 😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:08:18.194Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 3,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "+919934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal 😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:08:27.420Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 4,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "+919934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal 😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:08:27.985Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 5,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "+919934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal 😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:08:28.201Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 6,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "+919934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal 😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:08:28.419Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 7,
+  "fields": {
+    "Name": "Ranjit Pandey",
+    "Phone": "9934869719",
+    "Email": "ranjitpandey857@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "12:00 PM",
+    "SpecialRequests": "Ham Hayi Ujjwal😂😂",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:10:02.461Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 8,
+  "fields": {
+    "Name": "Anuj Kumar",
+    "Phone": "9876545678",
+    "Email": "prasadanujkumar045@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-24",
+    "Time": "09:00 AM",
+    "SpecialRequests": "My Are mY Best Brother Forever",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T14:13:53.938Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 9,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-25",
+    "Time": "09:00 AM",
+    "SpecialRequests": "Heloo",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-23T20:11:56.999Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 10,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-25",
+    "Time": "09:00 AM",
+    "SpecialRequests": "shjkwss",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-24T08:33:11.119Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 11,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-25",
+    "Time": "09:00 AM",
+    "SpecialRequests": "shjkwss",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-24T08:33:42.501Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 12,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-25",
+    "Time": "09:00 AM",
+    "SpecialRequests": "shjkwss",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-24T08:33:58.483Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 13,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "ap5766708@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-20",
+    "Time": "09:00 AM",
+    "SpecialRequests": "hdjkssss",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-24T08:46:13.222Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 14,
+  "fields": {
+    "Name": "Aman Kr Pandey",
+    "Phone": "+919934869719",
+    "Email": "tiwarysagar02@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-08-29",
+    "Time": "09:00 AM",
+    "SpecialRequests": "hyyy",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-08-28T14:27:39.304Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 15,
+  "fields": {
+    "Name": "Adarsh Thakur",
+    "Phone": "+919934869719",
+    "Email": "thakuradarh99@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-09-23",
+    "Time": "09:00 AM",
+    "SpecialRequests": "hyy",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-09-22T17:09:11.271Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 16,
+  "fields": {
+    "Name": "Naitik Sharma",
+    "Phone": "+919934869719",
+    "Email": "naitiksharma2203@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-09-24",
+    "Time": "03:00 PM",
+    "SpecialRequests": "Ha veg Only",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-09-22T19:51:26.259Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 17,
+  "fields": {
+    "Name": "Anish kumar",
+    "Phone": "+919934869719",
+    "Email": "singhanishaks62@gmail.com",
+    "Guests": "1 Person",
+    "Date": "2026-11-21",
+    "Time": "09:00 AM",
+    "SpecialRequests": "nothing",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-11-20T15:10:58.330Z"
+  }
+},
+{
+  "model": "app.reservation",
+  "pk": 18,
+  "fields": {
+    "Name": "keshav kumar",
+    "Phone": "+919934869719",
+    "Email": "keshavpathak906@gmail.com",
+    "Guests": "2 People",
+    "Date": "2026-12-11",
+    "Time": "03:00 PM",
+    "SpecialRequests": "dine table",
+    "Status": "Pending",
+    "TableNumber": null,
+    "CreatedAt": "2026-12-10T15:23:21.847Z"
+  }
+}
+]
