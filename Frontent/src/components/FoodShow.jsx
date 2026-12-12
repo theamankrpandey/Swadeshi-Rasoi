@@ -6,12 +6,17 @@ const FoodShow = () => {
   const [mydata, setMydata] = useState([]);
   const [activeIndex, setActiveIndex] = useState(null);
 
-  const Loaddata = async () => {
-    const api = "http://127.0.0.1:8000/foodshow/";
+
+const Loaddata = async () => {
+  try {
+    const api = "https://theamankrpandey.pythonanywhere.com/foodshow/";
     const response = await axios.get(api);
     console.log(response.data);
     setMydata(response.data);
-  };
+  } catch (error) {
+    console.error("FoodShow API Error:", error);
+  }
+};
 
   useEffect(() => {
     Loaddata();
