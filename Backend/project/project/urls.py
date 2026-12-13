@@ -14,32 +14,33 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
-from django.contrib import admin
-from django.urls import path
-from django.urls import path, include
-from django.conf import settings
-from django.conf.urls.static import static
-from rest_framework.routers import DefaultRouter
-from app.views import *
 
+from django.contrib import admin
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from app.views import (
+    ItemViewSet,
+    FoodShowViewSet,
+    ChefViewSet,
+    ReviewViewSet,
+    ReservationViewSet,
+    account_register,
+    account_login,
+    account_logout,
+)
 
 router = DefaultRouter()
+
 router.register(r"items", ItemViewSet, basename="items")
 router.register(r"foodshow", FoodShowViewSet, basename="foodshow")
 router.register(r"chefs", ChefViewSet, basename="chefs")
 router.register(r"reviews", ReviewViewSet, basename="reviews")
-router.register(r"Reservation",ReservationViewSet, basename="Reservation")
-router.register(r"Account",AccountSerializer, basename="Account")
-router.register(r"Reservation",ReservationViewSet, basename="Reservation")
+router.register(r"Reservation", ReservationViewSet, basename="Reservation")
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('', include(router.urls)),
-    path('register/', account_register, name='account_register'),
-    path('login/', account_login, name='account_login'),
-    path('logout/', account_logout, name='account_logout'),
-    
+    path("admin/", admin.site.urls),
+    path("", include(router.urls)),
+    path("register/", account_register, name="account_register"),
+    path("login/", account_login, name="account_login"),
+    path("logout/", account_logout, name="account_logout"),
 ]
-if settings.DEBUG:
-    if hasattr(settings, 'STATICFILES_DIRS') and settings.STATICFILES_DIRS:
-        urlpatterns += static(settings.STATIC_URL, document_root=settings.STATICFILES_DIRS[0])
