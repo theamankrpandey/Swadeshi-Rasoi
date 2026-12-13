@@ -100,7 +100,7 @@ const Register = () => {
               type="tel"
               id="phone"
               name="phone"
-              placeholder="98765 43210"
+              placeholder="98765 432XX"
               value={formData.phone}
               onChange={handleChange}
             />
