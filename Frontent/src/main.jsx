@@ -1,6 +1,7 @@
 
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
+import "./assets/css/index.css";
 import 'bootstrap/dist/css/bootstrap.min.css';  
 import { Provider } from 'react-redux';
 import store from '../Store.jsx';

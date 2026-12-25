@@ -790,6 +790,7 @@ body {
 @media (max-width: 600px) {
   .home-section {
     min-height: 560px;
+    min-width:400px;
     padding: 50px 25px 60px;
     background-size: cover;
     background-position: center;

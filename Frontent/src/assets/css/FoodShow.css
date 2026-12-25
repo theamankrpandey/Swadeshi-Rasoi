@@ -1,9 +1,19 @@
+/* ================= SECTION ================= */
+
 .showcase-section {
-  height: 750px;
   width: 100%;
+  height: auto;
   padding: 90px 7%;
   background: #f2f1f1;
+  box-sizing: border-box;
+  position: relative;
 }
+
+.showcase-section * {
+  box-sizing: border-box;
+}
+
+/* ================= HEADING ================= */
 
 .showcase-heading {
   text-align: center;
@@ -28,18 +38,22 @@
   color: #ed2d1d;
 }
 
+/* ================= GRID ================= */
+
 .showcase-grid {
   display: grid;
   grid-template-columns: 1.2fr 1fr 1fr;
-  grid-template-rows: repeat(2, 200px);
+  grid-auto-rows: 200px;
   gap: 25px;
-
+  width: 100%;
 }
 
 .showcase-item {
   overflow: hidden;
   border-radius: 20px;
   cursor: pointer;
+  min-width: 0;
+  min-height: 0;
 }
 
 .showcase-item:first-child {
@@ -47,15 +61,18 @@
 }
 
 .showcase-item img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: 0.4s;
+  transition: transform 0.4s ease;
 }
 
 .showcase-item:hover img {
   transform: scale(1.08);
 }
+
+/* ================= MODAL ================= */
 
 .showcase-modal-overlay {
   position: fixed;
@@ -64,8 +81,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 999;
+  z-index: 9999;
   padding: 30px;
+  overflow-y: auto;
 }
 
 .showcase-modal-content {
@@ -76,14 +94,15 @@
 }
 
 .showcase-modal-img {
+  display: block;
   width: 100%;
-  max-height: 65vh;
-  object-fit: cover;
+  max-height: 60vh;
+  object-fit: contain;
   border-radius: 20px;
 }
 
 .showcase-modal-title {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Georgia, serif;
   color: white;
   font-size: 30px;
   margin: 25px 0 12px;
@@ -123,7 +142,7 @@
 
 .showcase-modal-close {
   position: absolute;
-  top: -45px;
+  top: -40px;
   right: 0;
   border: none;
   background: transparent;
@@ -132,10 +151,25 @@
   cursor: pointer;
 }
 
+/* ================= TABLET ================= */
+
 @media (max-width: 900px) {
+  .showcase-section {
+    padding: 60px 5%;
+  }
+
+  .showcase-heading {
+    margin-bottom: 30px;
+  }
+
+  .showcase-heading h2 {
+    font-size: 36px;
+  }
+
   .showcase-grid {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(3, 220px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 220px;
+    gap: 15px;
   }
 
   .showcase-item:first-child {
@@ -144,13 +178,78 @@
   }
 }
 
+/* ================= MOBILE ================= */
+
 @media (max-width: 600px) {
+  .showcase-section {
+    padding: 40px 16px;
+    height: auto;
+  }
+
+  .showcase-heading {
+    margin-bottom: 25px;
+  }
+
+  .showcase-heading span {
+    font-size: 16px;
+  }
+
+  .showcase-heading h2 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
   .showcase-grid {
     grid-template-columns: 1fr;
     grid-template-rows: none;
+    grid-auto-rows: auto;
+    gap: 15px;
   }
 
+  .showcase-item,
   .showcase-item:first-child {
-    grid-column: span 1;
+    grid-column: auto;
+    grid-row: auto;
+    height: 220px;
+    border-radius: 15px;
+  }
+
+  .showcase-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .showcase-modal-overlay {
+    padding: 45px 15px 20px;
+  }
+
+  .showcase-modal-content {
+    width: 100%;
+  }
+
+  .showcase-modal-img {
+    max-height: 45vh;
+    border-radius: 12px;
+  }
+
+  .showcase-modal-title {
+    font-size: 23px;
+    margin: 15px 0 10px;
+  }
+
+  .showcase-modal-desc {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .showcase-modal-nav button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .showcase-modal-close {
+    top: -35px;
+    font-size: 24px;
   }
 }
