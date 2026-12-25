@@ -213,7 +213,7 @@ const Home = () => {
 
           <div className="category-card activ">
             <img
-              src="https://themewagon.github.io/sarab/img/menu/3.jpg"
+              src="https://www.jaylynnlittle.com/wp-content/uploads/2026/03/9D3A3326-819x1024.jpg"
               alt="Fried Chicken"
             />
             <h4>Fried Chicken</h4>
